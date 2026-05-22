@@ -3,12 +3,20 @@
   "WorkspaceRootPath": "E:\\Github_codes\\Seasharp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1814D278-A073-4735-AED4-152E015D5CC8}|Seasharp.csproj|e:\\github_codes\\seasharp\\propertiessharp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1814D278-A073-4735-AED4-152E015D5CC8}|Seasharp.csproj|solutionrelative:propertiessharp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1814D278-A073-4735-AED4-152E015D5CC8}|Seasharp.csproj|e:\\github_codes\\seasharp\\listofobjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1814D278-A073-4735-AED4-152E015D5CC8}|Seasharp.csproj|solutionrelative:listofobjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1814D278-A073-4735-AED4-152E015D5CC8}|Seasharp.csproj|e:\\github_codes\\seasharp\\arrayssharp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1814D278-A073-4735-AED4-152E015D5CC8}|Seasharp.csproj|solutionrelative:arrayssharp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1814D278-A073-4735-AED4-152E015D5CC8}|Seasharp.csproj|e:\\github_codes\\seasharp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1814D278-A073-4735-AED4-152E015D5CC8}|Seasharp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1814D278-A073-4735-AED4-152E015D5CC8}|Seasharp.csproj|e:\\github_codes\\seasharp\\propertiessharp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1814D278-A073-4735-AED4-152E015D5CC8}|Seasharp.csproj|solutionrelative:propertiessharp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,25 +31,51 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "ListofObjects.cs",
+              "DocumentMoniker": "E:\\Github_codes\\Seasharp\\ListofObjects.cs",
+              "RelativeDocumentMoniker": "ListofObjects.cs",
+              "ToolTip": "E:\\Github_codes\\Seasharp\\ListofObjects.cs",
+              "RelativeToolTip": "ListofObjects.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAwwDwAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:18:53.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Arrayssharp.cs",
+              "DocumentMoniker": "E:\\Github_codes\\Seasharp\\Arrayssharp.cs",
+              "RelativeDocumentMoniker": "Arrayssharp.cs",
+              "ToolTip": "E:\\Github_codes\\Seasharp\\Arrayssharp.cs",
+              "RelativeToolTip": "Arrayssharp.cs",
+              "ViewState": "AgIAABEAAAAgMzMzMzMpwEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T12:10:01.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "propertiessharp.cs",
               "DocumentMoniker": "E:\\Github_codes\\Seasharp\\propertiessharp.cs",
               "RelativeDocumentMoniker": "propertiessharp.cs",
               "ToolTip": "E:\\Github_codes\\Seasharp\\propertiessharp.cs",
               "RelativeToolTip": "propertiessharp.cs",
-              "ViewState": "AgIAAB8AAACA//////8pwC4AAAAZAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-22T10:48:05.671Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "E:\\Github_codes\\Seasharp\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "E:\\Github_codes\\Seasharp\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-22T10:39:08.78Z",
               "EditorCaption": ""
