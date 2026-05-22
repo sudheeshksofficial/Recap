@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\code\\Seasharp\\Seasharp.csproj",
+      "projectUniqueName": "E:\\Github_codes\\Seasharp\\Seasharp.csproj",
       "projectName": "Seasharp",
-      "projectPath": "E:\\code\\Seasharp\\Seasharp.csproj",
+      "projectPath": "E:\\Github_codes\\Seasharp\\Seasharp.csproj",
       "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
-      "outputPath": "E:\\code\\Seasharp\\obj\\",
+      "outputPath": "E:\\Github_codes\\Seasharp\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -1,0 +1,15 @@
+E:\Github_codes\Seasharp\bin\Debug\net9.0\Seasharp.exe
+E:\Github_codes\Seasharp\bin\Debug\net9.0\Seasharp.deps.json
+E:\Github_codes\Seasharp\bin\Debug\net9.0\Seasharp.runtimeconfig.json
+E:\Github_codes\Seasharp\bin\Debug\net9.0\Seasharp.dll
+E:\Github_codes\Seasharp\bin\Debug\net9.0\Seasharp.pdb
+E:\Github_codes\Seasharp\obj\Debug\net9.0\Seasharp.GeneratedMSBuildEditorConfig.editorconfig
+E:\Github_codes\Seasharp\obj\Debug\net9.0\Seasharp.AssemblyInfoInputs.cache
+E:\Github_codes\Seasharp\obj\Debug\net9.0\Seasharp.AssemblyInfo.cs
+E:\Github_codes\Seasharp\obj\Debug\net9.0\Seasharp.csproj.CoreCompileInputs.cache
+E:\Github_codes\Seasharp\obj\Debug\net9.0\Seasharp.sourcelink.json
+E:\Github_codes\Seasharp\obj\Debug\net9.0\Seasharp.dll
+E:\Github_codes\Seasharp\obj\Debug\net9.0\refint\Seasharp.dll
+E:\Github_codes\Seasharp\obj\Debug\net9.0\Seasharp.pdb
+E:\Github_codes\Seasharp\obj\Debug\net9.0\Seasharp.genruntimeconfig.cache
+E:\Github_codes\Seasharp\obj\Debug\net9.0\ref\Seasharp.dll

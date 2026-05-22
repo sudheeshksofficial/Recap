@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Seasharp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+eeee6dc0ce92d19875e73b60df84f2882c1a6da1")]
 [assembly: System.Reflection.AssemblyProductAttribute("Seasharp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Seasharp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

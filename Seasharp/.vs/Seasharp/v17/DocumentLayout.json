@@ -1,12 +1,54 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "E:\\code\\Seasharp\\",
-  "Documents": [],
+  "WorkspaceRootPath": "E:\\Github_codes\\Seasharp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1814D278-A073-4735-AED4-152E015D5CC8}|Seasharp.csproj|e:\\github_codes\\seasharp\\propertiessharp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1814D278-A073-4735-AED4-152E015D5CC8}|Seasharp.csproj|solutionrelative:propertiessharp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1814D278-A073-4735-AED4-152E015D5CC8}|Seasharp.csproj|e:\\github_codes\\seasharp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1814D278-A073-4735-AED4-152E015D5CC8}|Seasharp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "propertiessharp.cs",
+              "DocumentMoniker": "E:\\Github_codes\\Seasharp\\propertiessharp.cs",
+              "RelativeDocumentMoniker": "propertiessharp.cs",
+              "ToolTip": "E:\\Github_codes\\Seasharp\\propertiessharp.cs",
+              "RelativeToolTip": "propertiessharp.cs",
+              "ViewState": "AgIAAB8AAACA//////8pwC4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T10:48:05.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Github_codes\\Seasharp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\Github_codes\\Seasharp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T10:39:08.78Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

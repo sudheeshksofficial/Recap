@@ -4,7 +4,8 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            propertiessharp objets = new propertiessharp();
+            objets.Operation();
         }
     }
 }
